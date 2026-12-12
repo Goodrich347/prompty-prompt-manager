@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Hassan Tavangar
+
+name: prompty
+label: Prompty
+version: "0.1.0"
+manifest_version: 2
+api_version: 1
+description: "Prompt library in a side drawer for Hermes Desktop: folders with colors, pins, search, copy or insert into the composer"
+author: Hassan Tavangar
+license: MIT
+homepage: https://github.com/Goodrich347/hermes-prompty
+tags: [desktop, prompts, snippets, library]
+requires_hermes: ">=0.21.3"
+category: desktop
+tier: community
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
