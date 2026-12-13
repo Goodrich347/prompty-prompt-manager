@@ -2,16 +2,16 @@
 # Copyright (c) 2026 Hassan Tavangar
 
 name: prompty
-label: Prompty
-version: "0.1.0"
+label: Prompty Prompt Manager
+version: "0.2.0"
 manifest_version: 2
 api_version: 1
-description: "Prompt library in a side drawer for Hermes Desktop: folders with colors, pins, search, copy or insert into the composer"
+description: "Prompty Prompt Manager: a visual prompt library for Hermes Desktop with coloured folders, pins, search, keyboard quick-pick, drag reorder and JSON import/export. Opens from the status bar (vertical or horizontal layout), docks as a side panel or a full page, and copies or inserts into the composer. Best with the Glasswork plugin installed."
 author: Hassan Tavangar
 license: MIT
-homepage: https://github.com/Goodrich347/hermes-prompty
-tags: [desktop, prompts, snippets, library]
-requires_hermes: ">=0.21.3"
+homepage: https://github.com/Goodrich347/prompty-prompt-manager
+tags: [desktop, prompts, snippets, library, prompt-manager]
+requires_hermes: ">=0.21.5"
 category: desktop
 tier: community
 capabilities:
